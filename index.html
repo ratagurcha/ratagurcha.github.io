@@ -1,0 +1,1090 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>越南phim17x_越南影视剧集在线观看_越南电影与剧集分类指南</title>
+<meta name="description" content="越南phim17x聚焦越南影视内容，收录越南电影、越南剧集、短片与翻拍剧条目，提供分类索引、更新动态、深度解析与观看顺序建议，适合想了解越南影视的观众参考。">
+<meta name="keywords" content="越南电影,越南剧集,越南短片,越南翻拍剧,越南影视分类">
+<style>
+:root{
+  --da:#0d1f1c;
+  --da-2:#12302a;
+  --jade:#0f7a63;
+  --jade-l:#17a184;
+  --gold:#d9a441;
+  --gold-l:#f0c877;
+  --ink:#17211f;
+  --ink-2:#3c4b47;
+  --ink-3:#6b7d78;
+  --line:#dfe7e3;
+  --bg:#f6f9f7;
+  --panel:#ffffff;
+  --panel-2:#eef5f1;
+  --radius:14px;
+  --radius-s:8px;
+  --shadow:0 1px 2px rgba(13,31,28,.06),0 8px 24px rgba(13,31,28,.06);
+  --shadow-s:0 1px 2px rgba(13,31,28,.08);
+  --head-h:64px;
+  --notice-h:40px;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--sans);color:var(--ink);background:var(--bg);
+  font-size:15px;line-height:1.75;-webkit-font-smoothing:antialiased;
+}
+img{display:block;max-width:100%}
+a{color:var(--jade);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+[id]{scroll-margin-top:calc(var(--head-h) + var(--notice-h) + 16px)}
+:focus-visible{outline:2px solid var(--jade-l);outline-offset:2px;border-radius:4px}
+
+/* ---------- 公告条 ---------- */
+.notice{
+  position:sticky;top:0;z-index:60;height:var(--notice-h);
+  background:linear-gradient(90deg,var(--da),var(--da-2) 60%,#1a3d34);
+  color:#dbeae4;display:flex;align-items:center;overflow:hidden;
+  font-size:13px;letter-spacing:.2px;
+}
+.notice .wrap{display:flex;align-items:center;gap:14px;width:100%}
+.notice .n-tag{
+  flex:none;background:var(--gold);color:#241a06;font-weight:700;
+  padding:2px 9px;border-radius:99px;font-size:11.5px;letter-spacing:.5px;
+}
+.notice .n-body{display:flex;gap:26px;animation:tick 34s linear infinite;white-space:nowrap}
+.notice .n-body span{position:relative;padding-left:14px}
+.notice .n-body span::before{
+  content:"";position:absolute;left:0;top:50%;width:5px;height:5px;border-radius:50%;
+  background:var(--jade-l);transform:translateY(-50%);
+}
+@keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.notice .n-body{animation:none}}
+
+/* ---------- 页头 ---------- */
+header.site{
+  position:sticky;top:var(--notice-h);z-index:55;height:var(--head-h);
+  background:rgba(255,255,255,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+header.site .wrap{height:100%;display:flex;align-items:center;gap:22px}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand .mark{width:34px;height:34px;flex:none}
+.brand .b-txt{display:flex;flex-direction:column;line-height:1.1}
+.brand .b-name{font-size:17px;font-weight:800;letter-spacing:-.3px;color:var(--da)}
+.brand .b-sub{font-size:10px;color:var(--ink-3);letter-spacing:1.4px;text-transform:uppercase}
+nav.main{display:flex;gap:4px;flex:1;overflow:auto;scrollbar-width:none}
+nav.main::-webkit-scrollbar{display:none}
+nav.main a{
+  color:var(--ink-2);font-size:13.5px;padding:7px 11px;border-radius:99px;white-space:nowrap;
+}
+nav.main a:hover{background:var(--panel-2);color:var(--jade);text-decoration:none}
+.head-act{display:flex;gap:8px;flex:none}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  border:1px solid transparent;border-radius:99px;cursor:pointer;
+  font-family:inherit;font-size:13px;font-weight:600;padding:8px 16px;
+  transition:.18s ease;
+}
+.btn-primary{background:var(--jade);color:#fff}
+.btn-primary:hover{background:var(--jade-l);text-decoration:none}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--jade);color:var(--jade);text-decoration:none}
+.wrap{width:min(1360px,100% - 40px);margin-inline:auto}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#eaf5f0;
+  background:radial-gradient(1200px 520px at 82% -10%,#1d5a4b 0%,transparent 62%),
+             radial-gradient(800px 400px at 8% 110%,#16423a 0%,transparent 60%),
+             linear-gradient(160deg,var(--da) 0%,#0a1a17 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:56px 56px;mask-image:radial-gradient(70% 70% at 60% 40%,#000,transparent);
+}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;
+  padding:56px 0 60px;align-items:center}
+.hero .kicker{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:1.6px;
+  color:var(--gold-l);border:1px solid rgba(217,164,65,.4);padding:4px 12px;border-radius:99px;
+  margin-bottom:18px;text-transform:uppercase;
+}
+.hero h1{font-size:clamp(34px,4.6vw,52px);letter-spacing:-1.2px;color:#fff}
+.hero h1 .accent{color:var(--gold-l)}
+.hero .lead{margin-top:16px;font-size:15.5px;color:#b9d2c9;max-width:52ch;line-height:1.85}
+.hero .lead b{color:#e8f4ef;font-weight:600}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.hero .btn-primary{background:var(--gold);color:#2a1f06}
+.hero .btn-primary:hover{background:var(--gold-l)}
+.hero .btn-ghost{border-color:rgba(255,255,255,.24);color:#d7e8e1}
+.hero .btn-ghost:hover{border-color:var(--gold-l);color:var(--gold-l);text-decoration:none}
+.hero-stats{display:flex;gap:26px;margin-top:34px;flex-wrap:wrap}
+.hero-stats div{display:flex;flex-direction:column}
+.hero-stats strong{font-size:22px;color:#fff;letter-spacing:-.5px}
+.hero-stats span{font-size:11.5px;color:#8fb0a5;letter-spacing:.6px}
+.hero-vis{position:relative;display:flex;justify-content:center}
+.hero-vis svg{width:100%;max-width:420px;height:auto;filter:drop-shadow(0 20px 40px rgba(0,0,0,.35))}
+.hero-badge{
+  position:absolute;bottom:6px;right:8px;background:rgba(9,26,22,.86);
+  border:1px solid rgba(217,164,65,.35);border-radius:12px;padding:8px 13px;
+  font-size:11.5px;color:#cfe4dc;backdrop-filter:blur(6px);
+}
+.hero-badge b{color:var(--gold-l)}
+
+/* ---------- 主体三栏 ---------- */
+.layout{
+  display:grid;grid-template-columns:186px minmax(0,1fr) 268px;gap:30px;
+  padding:34px 0 60px;align-items:start;
+}
+aside.rail-l,aside.rail-r{position:sticky;top:calc(var(--head-h) + var(--notice-h) + 20px)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-s)}
+.panel-h{
+  padding:12px 15px;border-bottom:1px solid var(--line);font-size:12px;font-weight:700;
+  letter-spacing:1.2px;color:var(--ink-3);text-transform:uppercase;
+  display:flex;justify-content:space-between;align-items:center;
+}
+.channels{padding:8px;display:flex;flex-direction:column;gap:2px}
+.channels a{
+  display:flex;justify-content:space-between;align-items:center;gap:6px;
+  padding:7px 10px;border-radius:var(--radius-s);font-size:13.5px;color:var(--ink-2);
+}
+.channels a:hover{background:var(--panel-2);color:var(--jade);text-decoration:none}
+.channels a .cnt{font-size:11px;color:var(--ink-3);background:var(--panel-2);padding:0 6px;border-radius:99px}
+.channels a:hover .cnt{background:#fff;color:var(--jade)}
+.rail-note{padding:12px 15px;font-size:12px;color:var(--ink-3);line-height:1.7;border-top:1px dashed var(--line)}
+
+.hotlist{padding:6px 0}
+.hotlist a{display:flex;gap:10px;padding:8px 15px;align-items:flex-start;color:var(--ink-2);font-size:13.5px}
+.hotlist a:hover{background:var(--panel-2);text-decoration:none}
+.hotlist .rank{
+  flex:none;width:18px;height:18px;border-radius:5px;background:var(--panel-2);color:var(--ink-3);
+  font-size:11px;font-weight:700;display:grid;place-items:center;margin-top:2px;
+}
+.hotlist a:nth-child(-n+3) .rank{background:var(--da);color:var(--gold-l)}
+.hotlist .t{display:flex;flex-direction:column;gap:1px;min-width:0}
+.hotlist .t small{font-size:11px;color:var(--ink-3)}
+.upd{padding:6px 15px 14px}
+.upd li{font-size:12.5px;color:var(--ink-2);padding:6px 0;border-bottom:1px dashed var(--line);display:flex;gap:8px}
+.upd li:last-child{border-bottom:0}
+.upd time{color:var(--jade);font-variant-numeric:tabular-nums;flex:none;font-size:11.5px}
+
+/* 主栏 */
+main{min-width:0;display:flex;flex-direction:column;gap:34px}
+section.block{scroll-margin-top:120px}
+.block-h{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+.block-h h2{font-size:20px;letter-spacing:-.4px;display:flex;align-items:center;gap:9px}
+.block-h h2::before{content:"";width:4px;height:17px;border-radius:2px;background:linear-gradient(var(--jade),var(--gold))}
+.block-h .sub{font-size:12.5px;color:var(--ink-3)}
+.block-h a.more{font-size:12.5px;color:var(--jade);white-space:nowrap}
+
+/* 概览 */
+.overview{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:24px 26px;box-shadow:var(--shadow-s);
+}
+.overview p{color:var(--ink-2);font-size:14.5px;line-height:1.9}
+.overview p + p{margin-top:12px}
+.overview .lead-in{color:var(--ink);font-weight:600;font-size:15px}
+.ov-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:18px;padding-top:16px;border-top:1px dashed var(--line)}
+.ov-tags span{font-size:12px;background:var(--panel-2);color:var(--ink-2);padding:4px 11px;border-radius:99px}
+
+/* 卡片网格 */
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow-s);display:flex;flex-direction:column;
+  transition:.2s ease;
+}
+.card:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#c8dcd5}
+.card .thumb{position:relative;aspect-ratio:4/3;background:var(--panel-2);overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover}
+.card .type{
+  position:absolute;top:9px;left:9px;background:rgba(10,26,22,.82);color:#e7f3ee;
+  font-size:11px;padding:2px 9px;border-radius:99px;backdrop-filter:blur(4px);
+}
+.card .body{padding:13px 14px 15px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-size:14.5px;letter-spacing:-.2px;line-height:1.45}
+.card h3 a{color:var(--ink)}
+.card h3 a:hover{color:var(--jade);text-decoration:none}
+.card .desc{font-size:12.5px;color:var(--ink-3);line-height:1.7;flex:1}
+.card .meta{display:flex;flex-wrap:wrap;gap:5px}
+.card .meta span{font-size:11px;background:var(--panel-2);color:var(--ink-2);padding:2px 8px;border-radius:5px}
+.card .foot{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:9px}
+.card .score{color:var(--gold);font-weight:700;font-variant-numeric:tabular-nums}
+
+/* 更新流 */
+.updates{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.updates li{display:flex;gap:14px;padding:13px 18px;border-bottom:1px solid var(--line);align-items:baseline}
+.updates li:last-child{border-bottom:0}
+.updates li:hover{background:#fafcfb}
+.updates .u-name{font-size:14px;font-weight:600;color:var(--ink);flex:none}
+.updates .u-name a{color:var(--ink)}
+.updates .u-name a:hover{color:var(--jade);text-decoration:none}
+.updates .u-txt{font-size:12.5px;color:var(--ink-3);flex:1;min-width:0}
+.updates .u-time{font-size:11.5px;color:var(--jade);flex:none;font-variant-numeric:tabular-nums}
+
+/* 分类 */
+.cats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.cat{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:13px 14px;display:flex;flex-direction:column;gap:3px;transition:.18s;
+}
+.cat:hover{border-color:var(--jade);background:#fbfefd;text-decoration:none}
+.cat b{font-size:13.5px;color:var(--ink)}
+.cat small{font-size:11.5px;color:var(--ink-3)}
+
+/* 深度解析 */
+.deep{
+  background:linear-gradient(180deg,#fff,#fbfdfc);border:1px solid var(--line);
+  border-radius:var(--radius);padding:26px 28px;box-shadow:var(--shadow-s);
+}
+.deep h3{font-size:15.5px;margin:20px 0 8px;color:var(--da);display:flex;align-items:center;gap:8px}
+.deep h3:first-of-type{margin-top:6px}
+.deep h3::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold);flex:none}
+.deep p{font-size:14px;color:var(--ink-2);line-height:1.92;margin-bottom:10px}
+.deep ul{margin:8px 0 12px;padding-left:0}
+.deep ul li{font-size:13.5px;color:var(--ink-2);padding:5px 0 5px 18px;position:relative;line-height:1.8}
+.deep ul li::before{content:"";position:absolute;left:2px;top:14px;width:5px;height:5px;border-radius:1px;background:var(--jade-l)}
+.deep ul li b{color:var(--ink)}
+
+/* 观看路径 步骤 */
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:17px 18px;position:relative;overflow:hidden;
+}
+.step .n{
+  font-size:26px;font-weight:800;color:#e3efe9;position:absolute;right:14px;top:6px;
+  letter-spacing:-1px;font-variant-numeric:tabular-nums;
+}
+.step h4{font-size:14px;margin-bottom:6px;color:var(--da)}
+.step p{font-size:12.5px;color:var(--ink-3);line-height:1.78}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:9px}
+details.q{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:0 16px;transition:.18s;
+}
+details.q[open]{border-color:#bcd9d0;background:#fbfefd}
+details.q summary{
+  list-style:none;cursor:pointer;padding:13px 26px 13px 0;font-size:14px;font-weight:600;
+  color:var(--ink);position:relative;line-height:1.6;
+}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::after{
+  content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);
+  color:var(--jade);font-size:18px;font-weight:400;
+}
+details.q[open] summary::after{content:"−"}
+details.q .a{padding:0 0 15px;font-size:13.5px;color:var(--ink-2);line-height:1.85}
+
+/* 评论 */
+.comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cm{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-s);
+  padding:13px 15px;display:flex;flex-direction:column;gap:6px;
+}
+.cm .cm-h{display:flex;align-items:center;gap:8px}
+.cm .av{
+  width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:11.5px;font-weight:700;color:#fff;background:var(--da-2);
+}
+.cm .nick{font-size:12.5px;font-weight:600;color:var(--ink)}
+.cm .on{font-size:11px;color:var(--ink-3);margin-left:auto}
+.cm p{font-size:12.8px;color:var(--ink-2);line-height:1.75}
+.cm p b{color:var(--jade);font-weight:600}
+
+/* 资讯 */
+.news{display:flex;flex-direction:column;gap:12px}
+.news article{
+  display:grid;grid-template-columns:132px 1fr;gap:15px;background:var(--panel);
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-s);
+}
+.news article img{width:100%;height:100%;object-fit:cover;aspect-ratio:6/4}
+.news .n-body{padding:13px 15px 13px 0;display:flex;flex-direction:column;gap:5px}
+.news h3{font-size:14px;line-height:1.5}
+.news h3 a{color:var(--ink)}
+.news h3 a:hover{color:var(--jade);text-decoration:none}
+.news .n-meta{font-size:11.5px;color:var(--ink-3);display:flex;gap:10px}
+.news .n-meta time{color:var(--jade)}
+.news .n-sum{font-size:12.5px;color:var(--ink-3);line-height:1.7}
+
+/* 相关推荐 标签索引 */
+.tagindex{display:flex;flex-wrap:wrap;gap:9px}
+.tagindex a{
+  background:var(--panel);border:1px solid var(--line);border-radius:99px;
+  padding:7px 15px;font-size:13px;color:var(--ink-2);transition:.16s;
+}
+.tagindex a:hover{border-color:var(--jade);color:var(--jade);background:#fbfefd;text-decoration:none}
+.tagindex a small{color:var(--ink-3);font-size:11px;margin-left:5px}
+
+/* 时间线 */
+.timeline{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:6px 22px 18px}
+.timeline li{position:relative;padding:14px 0 14px 24px;border-left:2px solid var(--line);margin-left:6px}
+.timeline li:last-child{border-left-color:transparent}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:20px;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:2.5px solid var(--jade);
+}
+.timeline li:nth-child(-n+2)::before{border-color:var(--gold);background:var(--gold-l)}
+.timeline .tl-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.timeline .tl-h b{font-size:13.5px;color:var(--ink)}
+.timeline .tl-h time{font-size:11.5px;color:var(--jade);font-variant-numeric:tabular-nums}
+.timeline p{font-size:12.5px;color:var(--ink-3);margin-top:3px;line-height:1.7}
+
+/* 榜单 */
+.rank-board{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.rank-board table{width:100%;border-collapse:collapse;font-size:13px}
+.rank-board th{
+  text-align:left;font-size:11px;letter-spacing:1px;color:var(--ink-3);font-weight:700;
+  padding:10px 16px;background:var(--panel-2);text-transform:uppercase;
+}
+.rank-board td{padding:10px 16px;border-top:1px solid var(--line);color:var(--ink-2)}
+.rank-board td:first-child{color:var(--gold);font-weight:700;width:44px;font-variant-numeric:tabular-nums}
+.rank-board td b{color:var(--ink);font-weight:600}
+.rank-board td:last-child{text-align:right;font-variant-numeric:tabular-nums;color:var(--jade)}
+
+/* 页尾 */
+footer.site{background:var(--da);color:#a9c4ba;margin-top:20px}
+footer.site .wrap{padding:44px 0 26px}
+.f-top{display:grid;grid-template-columns:1.3fr 2fr;gap:44px;padding-bottom:32px;border-bottom:1px solid rgba(255,255,255,.1)}
+.f-brand{display:flex;flex-direction:column;gap:12px}
+.f-brand .brand .b-name{color:#fff}
+.f-brand .brand .b-sub{color:#6f8f85}
+.f-brand p{font-size:12.8px;line-height:1.85;color:#8fa9a0;max-width:34ch}
+.f-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.f-col h4{font-size:12px;letter-spacing:1.2px;color:var(--gold-l);margin-bottom:11px;text-transform:uppercase}
+.f-col a{display:block;font-size:12.8px;color:#a9c4ba;padding:3px 0}
+.f-col a:hover{color:#fff;text-decoration:none}
+.f-bot{display:flex;justify-content:space-between;gap:18px;padding-top:20px;flex-wrap:wrap;font-size:11.5px;color:#6f8f85;line-height:1.8}
+.f-bot p{max-width:64ch}
+
+/* 响应式 */
+@media (max-width:1180px){
+  .layout{grid-template-columns:170px minmax(0,1fr) 240px;gap:22px}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cats{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr) 260px;gap:24px}
+  aside.rail-l{display:none}
+  .hero .wrap{grid-template-columns:1fr;gap:30px;padding:42px 0 46px}
+  .hero-vis{order:-1;max-width:300px;margin-inline:auto}
+  nav.main{display:none}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:740px){
+  .wrap{width:calc(100% - 28px)}
+  .layout{grid-template-columns:minmax(0,1fr);gap:26px;padding:22px 0 40px}
+  aside.rail-r{position:static;order:2}
+  .hero .wrap{padding:30px 0 34px}
+  .hero h1{font-size:32px}
+  .hero-stats{gap:18px}
+  .cards{grid-template-columns:1fr}
+  .cats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:1fr}
+  .comments{grid-template-columns:1fr}
+  .news article{grid-template-columns:104px 1fr}
+  .overview,.deep{padding:18px 18px}
+  .f-top{grid-template-columns:1fr;gap:26px}
+  .f-cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .updates .u-name{font-size:13px}
+  .updates li{flex-wrap:wrap;gap:4px 12px}
+  .updates .u-txt{flex-basis:100%}
+  .head-act .btn-ghost{display:none}
+  .notice .n-body{gap:18px}
+  .rank-board td,.rank-board th{padding:9px 11px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="notice">
+  <div class="wrap">
+    <span class="n-tag">更新</span>
+    <div class="n-body">
+      <span>本周新增 9 部越南剧集条目，含 3 部翻拍剧</span>
+      <span>《湄公河岸》第 12 集已上线</span>
+      <span>越南短片单元新增 14 条</span>
+      <span>本周新增 9 部越南剧集条目，含 3 部翻拍剧</span>
+      <span>《湄公河岸》第 12 集已上线</span>
+      <span>越南短片单元新增 14 条</span>
+    </div>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="site">
+  <div class="wrap">
+    <div class="brand">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="1" y="1" width="38" height="38" rx="11" fill="#0d1f1c"/>
+        <path d="M10 26.5 17.5 12l5 9 3.2-5.4L30 26.5z" fill="#d9a441"/>
+        <circle cx="13" cy="11" r="2.6" fill="#17a184"/>
+      </svg>
+      <span class="b-txt">
+        <span class="b-name">越南phim17x</span>
+        <span class="b-sub">Phim Việt · 影视索引</span>
+      </span>
+    </div>
+    <nav class="main" aria-label="主题导航">
+      <a href="#overview">领域概览</a>
+      <a href="#featured">精选条目</a>
+      <a href="#updates">最新更新</a>
+      <a href="#cats">分类入口</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观看路径</a>
+      <a href="#faq">常见问答</a>
+      <a href="#comments">观众评论</a>
+      <a href="#news">相关资讯</a>
+      <a href="#timeline">条目时间线</a>
+    </nav>
+    <div class="head-act">
+      <a class="btn btn-ghost" href="#faq">新手指引</a>
+      <a class="btn btn-primary" href="#featured">浏览条目</a>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Phim Việt · 越南影视</span>
+      <h1>越南phim17x</h1>
+      <p class="lead">按剧集、电影、短片与翻拍剧四条线整理越南影视条目，收录 <b>湄公河题材年代剧</b>、<b>西贡都市情感剧</b>、<b>河内青春短片</b>与近年热门翻拍作品，每条附类型标签、更新进度与看点说明。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#featured">查看精选条目</a>
+        <a class="btn btn-ghost" href="#guide">第一次看从哪部开始</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>1,240+</strong><span>剧集与电影条目</span></div>
+        <div><strong>86</strong><span>越南短片收录</span></div>
+        <div><strong>每周三</strong><span>更新进度同步</span></div>
+      </div>
+    </div>
+    <div class="hero-vis">
+      <svg viewBox="0 0 420 340" role="img" aria-label="越南影视条目索引示意图">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#17a184"/><stop offset="1" stop-color="#0f7a63"/>
+          </linearGradient>
+          <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#d9a441"/><stop offset="1" stop-color="#f0c877"/>
+          </linearGradient>
+        </defs>
+        <rect x="34" y="40" width="352" height="220" rx="16" fill="#0a1a17" stroke="#1e4a3f" stroke-width="1.5"/>
+        <rect x="34" y="40" width="352" height="38" rx="16" fill="#12302a"/>
+        <rect x="34" y="62" width="352" height="16" fill="#12302a"/>
+        <circle cx="56" cy="59" r="4" fill="#d9a441"/>
+        <circle cx="70" cy="59" r="4" fill="#17a184"/>
+        <circle cx="84" cy="59" r="4" fill="#2c5c4f"/>
+        <rect x="52" y="96" width="98" height="140" rx="9" fill="url(#g1)" opacity=".9"/>
+        <rect x="60" y="106" width="82" height="52" rx="6" fill="#0a1a17" opacity=".35"/>
+        <rect x="60" y="168" width="60" height="7" rx="3.5" fill="#eaf5f0" opacity=".85"/>
+        <rect x="60" y="182" width="42" height="6" rx="3" fill="#eaf5f0" opacity=".45"/>
+        <rect x="60" y="204" width="34" height="18" rx="9" fill="#0a1a17" opacity=".4"/>
+        <rect x="162" y="96" width="98" height="66" rx="9" fill="#16423a" stroke="#2c5c4f"/>
+        <rect x="172" y="108" width="52" height="7" rx="3.5" fill="#8fb0a5"/>
+        <rect x="172" y="122" width="72" height="6" rx="3" fill="#3c6a5c"/>
+        <rect x="172" y="136" width="40" height="6" rx="3" fill="#3c6a5c"/>
+        <rect x="162" y="170" width="98" height="66" rx="9" fill="#16423a" stroke="#2c5c4f"/>
+        <rect x="172" y="182" width="62" height="7" rx="3.5" fill="#8fb0a5"/>
+        <rect x="172" y="196" width="44" height="6" rx="3" fill="#3c6a5c"/>
+        <rect x="172" y="210" width="66" height="6" rx="3" fill="#3c6a5c"/>
+        <rect x="272" y="96" width="98" height="48" rx="9" fill="url(#g2)" opacity=".92"/>
+        <rect x="282" y="108" width="46" height="7" rx="3.5" fill="#2a1f06" opacity=".7"/>
+        <rect x="282" y="122" width="64" height="6" rx="3" fill="#2a1f06" opacity=".45"/>
+        <rect x="272" y="152" width="98" height="84" rx="9" fill="#16423a" stroke="#2c5c4f"/>
+        <circle cx="298" cy="182" r="13" fill="#0a1a17" opacity=".5"/>
+        <path d="M294 175 L306 182 L294 189 Z" fill="#d9a441"/>
+        <rect x="282" y="204" width="70" height="6" rx="3" fill="#3c6a5c"/>
+        <rect x="282" y="216" width="50" height="6" rx="3" fill="#3c6a5c"/>
+        <rect x="34" y="276" width="352" height="1" fill="#1e4a3f"/>
+        <circle cx="86" cy="300" r="6" fill="#17a184"/>
+        <circle cx="150" cy="300" r="6" fill="#2c5c4f"/>
+        <circle cx="214" cy="300" r="6" fill="#d9a441"/>
+        <circle cx="278" cy="300" r="6" fill="#2c5c4f"/>
+        <circle cx="342" cy="300" r="6" fill="#17a184"/>
+      </svg>
+      <div class="hero-badge">本周热看 · <b>《湄公河岸》</b></div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="layout">
+
+    <!-- 左频道栏 -->
+    <aside class="rail-l">
+      <div class="panel">
+        <div class="panel-h">频道索引</div>
+        <div class="channels">
+          <a href="#cats">越南剧集 <span class="cnt">428</span></a>
+          <a href="#cats">越南电影 <span class="cnt">312</span></a>
+          <a href="#cats">越南短片 <span class="cnt">86</span></a>
+          <a href="#cats">翻拍剧 <span class="cnt">74</span></a>
+          <a href="#cats">年代剧 <span class="cnt">119</span></a>
+          <a href="#cats">都市情感 <span class="cnt">147</span></a>
+          <a href="#cats">青春校园 <span class="cnt">93</span></a>
+          <a href="#cats">家庭伦理 <span class="cnt">112</span></a>
+          <a href="#cats">喜剧小品 <span class="cnt">68</span></a>
+          <a href="#cats">悬疑惊悚 <span class="cnt">51</span></a>
+        </div>
+        <div class="rail-note">条目进度以每周三同步一次为准，剧集按电视台排播与流媒体上线分别标注。</div>
+      </div>
+    </aside>
+
+    <!-- 主内容 -->
+    <main>
+
+      <!-- 1 领域概览 -->
+      <section class="block" id="overview">
+        <div class="block-h">
+          <h2>越南影视内容概览</h2>
+          <span class="sub">四条主线 · 六类题材</span>
+        </div>
+        <div class="overview">
+          <p class="lead-in">越南影视大致可分四条主线：电视台长剧、院线电影、网络短片与翻拍剧。</p>
+          <p>电视台长剧以 VTV 与 HTV 两家排播为主，单部常见 30 至 45 集，题材集中在家庭伦理、都市情感与年代记忆。院线电影一年产出约 40 至 60 部，喜剧与恐怖是票房主力，近年也出现以湄公河三角洲、会安古镇为背景的地域题材。网络短片多在 YouTube 与本地平台发布，单集 10 至 20 分钟，青春校园与生活喜剧占比最高。翻拍剧多改编自中国、韩国与泰国作品，本地化程度差异很大，是判断是否值得看的关键点。</p>
+          <p>当前值得关注的几个方向：一是湄公河题材的年代剧持续升温，《湄公河岸》以 1960 年代水上市集为背景，播出后带动同类项目立项；二是西贡都市情感剧在流媒体端表现稳定，《西贡十二点》这类以夜班职业为切口的作品更受年轻观众欢迎；三是河内高校团队拍摄的短片在国际短片节获得提名，带动一批 15 分钟以内的作品进入大众视野。</p>
+          <div class="ov-tags">
+            <span>湄公河题材</span><span>西贡都市情感</span><span>河内青春短片</span>
+            <span>会安古镇取景</span><span>本地化翻拍</span><span>家庭伦理长剧</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2 精选条目 -->
+      <section class="block" id="featured">
+        <div class="block-h">
+          <h2>精选条目推荐</h2>
+          <span class="sub">9 部可优先查看的作品</span>
+        </div>
+        <div class="cards">
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/mekong-bank12/400/300" width="400" height="300" loading="lazy" alt="湄公河岸年代剧水上市集剧照">
+              <span class="type">年代剧</span>
+            </div>
+            <div class="body">
+              <h3><a href="#featured">湄公河岸</a></h3>
+              <p class="desc">以 1960 年代芹苴水上市集为背景，讲船运家族三代人的分合。水上实景拍摄比例高，方言对白保留原味，适合看地域年代质感。</p>
+              <div class="meta"><span>家庭伦理</span><span>40 集</span><span>连载至 12 集</span></div>
+              <div class="foot"><span>热度 9,420</span><span class="score">8.6</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/saigon-12pm07/400/300" width="400" height="300" loading="lazy" alt="西贡十二点都市情感剧夜景剧照">
+              <span class="type">都市情感</span>
+            </div>
+            <div class="body">
+              <h3><a href="#featured">西贡十二点</a></h3>
+              <p class="desc">围绕第一郡夜班护士、便利店店员与摩托网约车司机三条线展开，每集聚焦一个深夜时段，节奏偏慢但细节扎实。</p>
+              <div class="meta"><span>群像</span><span>24 集</span><span>已完结</span></div>
+              <div class="foot"><span>热度 8,170</span><span class="score">8.3</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/hoian-lamp33/400/300" width="400" height="300" loading="lazy" alt="会安灯笼电影古镇取景剧照">
+              <span class="type">院线电影</span>
+            </div>
+            <div class="body">
+              <h3><a href="#featured">会安灯笼</a></h3>
+              <p class="desc">会安古镇取景的爱情片，讲一名灯笼手艺人与返乡摄影师的一个雨季。摄影与美术是全片最强项，剧情偏温和。</p>
+              <div class="meta"><span>爱情</span><span>112 分钟</span><span>2025 院线</span></div>
+              <div class="foot"><span>热度 6,880</span><span class="score">7.9</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/hanoi-class21/400/300" width="400" height="300" loading="lazy" alt="河内十七岁青春短片校园剧照">
+              <span class="type">短片</span>
+            </div>
+            <div class="body">
+              <h3><a href="#featured">河内十七岁</a></h3>
+              <p class="desc">河内高校团队拍摄的 18 分钟短片，讲高考前最后一个雨季。手持镜头与实景音，适合作为接触越南短片的入门。</p>
+              <div class="meta"><span>青春校园</span><span>18 分钟</span><span>短片节提名</span></div>
+              <div class="foot"><span>热度 4,310</span><span class="score">8.1</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/phohouse-88/400/300" width="400" height="300" loading="lazy" alt="河粉店人家家庭伦理剧剧照">
+              <span class="type">家庭伦理</span>
+            </div>
+            <div class="body">
+              <h3><a href="#featured">河粉店人家</a></h3>
+              <p class="desc">一家三代经营河粉老店的日常剧，冲突集中在店铺继承与代际观念。台词密度高，适合喜欢生活流长剧的观众。</p>
+              <div class="meta"><span>生活流</span><span>36 集</span><span>已完结</span></div>
+              <div class="foot"><span>热度 7,240</span><span class="score">8.0</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/remake-wife45/400/300" width="400" height="300" loading="lazy" alt="翻拍剧迟来的春天的海报">
+              <span class="type">翻拍剧</span>
+            </div>
+            <div class="body">
+              <h3><a href="#featured">迟来的春天（越南版）</a></h3>
+              <p class="desc">改编自韩国家庭剧，把首尔换成岘港，加入渔业合作社线索。本地化改动集中在职业设定，主干情节与原版接近。</p>
+              <div class="meta"><span>家庭伦理</span><span>32 集</span><span>已完结</span></div>
+              <div class="foot"><span>热度 5,960</span><span class="score">7.4</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/dalat-mist19/400/300" width="400" height="300" loading="lazy" alt="大叻雾季悬疑剧山城街景剧照">
+              <span class="type">悬疑</span>
+            </div>
+            <div class="body">
+              <h3><a href="#featured">大叻雾季</a></h3>
+              <p class="desc">山城失踪案牵引出的双线叙事，一条走警方调查，一条走民宿老板的回忆。雾气与旧宅的空间感是主要看点。</p>
+              <div class="meta"><span>犯罪</span><span>16 集</span><span>连载至 9 集</span></div>
+              <div class="foot"><span>热度 6,120</span><span class="score">7.8</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/comedy-market66/400/300" width="400" height="300" loading="lazy" alt="市场三人组喜剧电影菜市场剧照">
+              <span class="type">院线电影</span>
+            </div>
+            <div class="body">
+              <h3><a href="#featured">市场三人组</a></h3>
+              <p class="desc">胡志明市菜市场三位摊主合伙开网店的喜剧，笑点来自方言与代际差异。节奏明快，是近年本地票房表现较好的喜剧之一。</p>
+              <div class="meta"><span>喜剧</span><span>98 分钟</span><span>2025 院线</span></div>
+              <div class="foot"><span>热度 7,530</span><span class="score">7.6</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/hue-river28/400/300" width="400" height="300" loading="lazy" alt="顺化河上纪录短片香江画面">
+              <span class="type">纪录短片</span>
+            </div>
+            <div class="body">
+              <h3><a href="#featured">顺化河上</a></h3>
+              <p class="desc">26 分钟纪录短片，跟拍香江上三代摆渡人的一年。没有旁白，靠环境声与访谈推进，适合想了解中部生活的观众。</p>
+              <div class="meta"><span>纪录</span><span>26 分钟</span><span>短片单元</span></div>
+              <div class="foot"><span>热度 3,180</span><span class="score">8.4</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3 最新更新 -->
+      <section class="block" id="updates">
+        <div class="block-h">
+          <h2>最新更新与排播动态</h2>
+          <span class="sub">近 7 天 10 条</span>
+        </div>
+        <ul class="updates panel">
+          <li><span class="u-name"><a href="#featured">湄公河岸</a></span><span class="u-txt">第 12 集上线，船运家族的分家谈判提前爆发</span><span class="u-time">12-03</span></li>
+          <li><span class="u-name"><a href="#featured">大叻雾季</a></span><span class="u-txt">第 9 集已更新，加入民宿旧客人的回忆线</span><span class="u-time">12-02</span></li>
+          <li><span class="u-name">越南短片单元</span><span class="u-txt">新增 14 条短片条目，含 5 部河内高校团队作品</span><span class="u-time">12-02</span></li>
+          <li><span class="u-name"><a href="#featured">西贡十二点</a></span><span class="u-txt">全 24 集上线完成，补充分集简介与角色表</span><span class="u-time">12-01</span></li>
+          <li><span class="u-name">翻拍剧专区</span><span class="u-txt">新增 3 部本地化翻拍条目，标注原版与改动点</span><span class="u-time">11-30</span></li>
+          <li><span class="u-name"><a href="#featured">市场三人组</a></span><span class="u-txt">上线流媒体版本，增加 6 分钟删减片段说明</span><span class="u-time">11-29</span></li>
+          <li><span class="u-name"><a href="#featured">河粉店人家</a></span><span class="u-txt">补全 36 集分集标题，便于按剧情段查找</span><span class="u-time">11-28</span></li>
+          <li><span class="u-name">VTV 排播表</span><span class="u-txt">2026 年第一季度家庭伦理档期公布，共 4 部新剧</span><span class="u-time">11-27</span></li>
+          <li><span class="u-name"><a href="#featured">顺化河上</a></span><span class="u-txt">入围区域短片展映单元，新增导演访谈摘要</span><span class="u-time">11-26</span></li>
+          <li><span class="u-name"><a href="#featured">会安灯笼</a></span><span class="u-txt">院线下线，线上版本预计 12 月中旬开放</span><span class="u-time">11-25</span></li>
+        </ul>
+      </section>
+
+      <!-- 4 分类入口 -->
+      <section class="block" id="cats">
+        <div class="block-h">
+          <h2>分类入口</h2>
+          <span class="sub">按题材与形态划分</span>
+        </div>
+        <div class="cats">
+          <a class="cat" href="#featured"><b>越南剧集</b><small>电视台长剧为主 · 428 条</small></a>
+          <a class="cat" href="#featured"><b>越南电影</b><small>院线与网络发行 · 312 条</small></a>
+          <a class="cat" href="#featured"><b>越南短片</b><small>15–30 分钟 · 86 条</small></a>
+          <a class="cat" href="#featured"><b>翻拍剧</b><small>标注原版与改动 · 74 条</small></a>
+          <a class="cat" href="#featured"><b>年代剧</b><small>1950–1980 年代背景 · 119 条</small></a>
+          <a class="cat" href="#featured"><b>都市情感</b><small>胡志明市与河内 · 147 条</small></a>
+          <a class="cat" href="#featured"><b>青春校园</b><small>短片与网络剧居多 · 93 条</small></a>
+          <a class="cat" href="#featured"><b>家庭伦理</b><small>长剧主力类型 · 112 条</small></a>
+        </div>
+      </section>
+
+      <!-- 5 深度解析 -->
+      <section class="block" id="deep">
+        <div class="block-h">
+          <h2>深度解析：越南影视怎么挑</h2>
+          <span class="sub">题材差异与判断维度</span>
+        </div>
+        <div class="deep">
+          <h3>电视台长剧与网络短剧的差别</h3>
+          <p>电视台长剧按周播节奏推进，单集 45 分钟，冲突铺陈慢但人物弧线完整，适合连续追看；网络短剧单集多在 10 到 20 分钟，靠单集钩子留人，人物关系相对扁平。判断一部作品属于哪一类，最直接的方法是看集数与单集时长：30 集以上、单集 40 分钟以上，基本是电视台长剧；10 集以内、单集不足 25 分钟，多为网络出品。</p>
+          <h3>翻拍剧的本地化程度怎么看</h3>
+          <p>翻拍是近年越南影视产出中占比上升最快的一类。是否值得看，主要看三点：</p>
+          <ul>
+            <li><b>职业设定是否重写</b>：把原作的白领改成渔民、摊贩或合作社职员，通常意味着编剧做了本地化；只换城市名则改动有限。</li>
+            <li><b>集数是否压缩</b>：原版 50 集压到 32 集，一般会砍掉支线，节奏更紧；反过来拉长则要警惕注水。</li>
+            <li><b>结局是否重拍</b>：部分翻拍会改写结局，这类作品在条目里会单独标注「结局不同」。</li>
+          </ul>
+          <h3>年代剧的地域质感从哪来</h3>
+          <p>越南年代剧的质量差异，很大程度上取决于取景与方言。以湄公河三角洲为背景的作品，如果在水上市集实景拍摄、保留南部口音，生活质感会明显更强；反之在摄影棚搭景、统一用标准河内腔，容易失去地域辨识度。《湄公河岸》属于前者，《迟来的春天（越南版）》则介于两者之间。</p>
+          <h3>短片值不值得花时间</h3>
+          <p>越南短片数量多但质量分散。比较可靠的筛选方式是看制作团队与展映记录：高校影视系团队作品通常完成度稳定，入围区域短片展映的条目一般有基本的叙事完整度。短片更适合作为接触越南影像风格的入口，而不是替代长剧的消费选择。</p>
+        </div>
+      </section>
+
+      <!-- 6 观看路径 -->
+      <section class="block" id="guide">
+        <div class="block-h">
+          <h2>观看路径与选择依据</h2>
+          <span class="sub">从入门到深入的四步</span>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="n">01</span>
+            <h4>先看一部短片建立语感</h4>
+            <p>从《河内十七岁》或《顺化河上》开始，18 到 26 分钟，能快速感受越南影像的镜头习惯与生活节奏，试错成本低。</p>
+          </div>
+          <div class="step">
+            <span class="n">02</span>
+            <h4>再选一部完结长剧</h4>
+            <p>优先选已完结、集数在 24 至 36 集之间的作品，例如《西贡十二点》《河粉店人家》，避免追更中断带来的体验落差。</p>
+          </div>
+          <div class="step">
+            <span class="n">03</span>
+            <h4>按题材偏好分流</h4>
+            <p>喜欢生活流就看家庭伦理，喜欢氛围感就看《大叻雾季》这类悬疑，喜欢地域风光就挑会安、顺化、芹苴取景的作品。</p>
+          </div>
+          <div class="step">
+            <span class="n">04</span>
+            <h4>最后再碰翻拍剧</h4>
+            <p>翻拍剧需要对照原版判断改动价值，建议在熟悉本地表演风格后再看，更容易分辨哪些改动是加分、哪些是妥协。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 热门榜单 -->
+      <section class="block" id="rank">
+        <div class="block-h">
+          <h2>本周条目热度榜</h2>
+          <span class="sub">按站内查看量排序</span>
+        </div>
+        <div class="rank-board">
+          <table>
+            <thead>
+              <tr><th>#</th><th>条目</th><th>类型</th><th>热度</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td><b>湄公河岸</b></td><td>年代剧</td><td>9,420</td></tr>
+              <tr><td>2</td><td><b>西贡十二点</b></td><td>都市情感</td><td>8,170</td></tr>
+              <tr><td>3</td><td><b>市场三人组</b></td><td>喜剧电影</td><td>7,530</td></tr>
+              <tr><td>4</td><td><b>河粉店人家</b></td><td>家庭伦理</td><td>7,240</td></tr>
+              <tr><td>5</td><td><b>会安灯笼</b></td><td>爱情电影</td><td>6,880</td></tr>
+              <tr><td>6</td><td><b>大叻雾季</b></td><td>悬疑剧</td><td>6,120</td></tr>
+              <tr><td>7</td><td><b>迟来的春天（越南版）</b></td><td>翻拍剧</td><td>5,960</td></tr>
+              <tr><td>8</td><td><b>河内十七岁</b></td><td>青春短片</td><td>4,310</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 8 FAQ -->
+      <section class="block" id="faq">
+        <div class="block-h">
+          <h2>常见问答</h2>
+          <span class="sub">6 个高频问题</span>
+        </div>
+        <div class="faq">
+          <details class="q">
+            <summary>越南剧集一般多久更新一次？</summary>
+            <div class="a">电视台长剧通常一周更新 2 至 3 集，按 VTV 与 HTV 的排播表走，遇到节假日会顺延；网络剧多为一次性放出全季，或每周固定一天更新 2 集。条目页会标注「连载至第几集」，以每周三的同步为准。</div>
+          </details>
+          <details class="q">
+            <summary>越南剧集和越南短片有什么区别？</summary>
+            <div class="a">主要差在体量与制作方式。剧集多为电视台或流媒体投资，30 集以上、单集 40 分钟，人物关系复杂；短片多在 15 至 30 分钟，由独立团队或高校影视系制作，叙事更聚焦单一情境。两者在表演风格上也有差异，短片更偏自然主义。</div>
+          </details>
+          <details class="q">
+            <summary>第一次接触越南影视，从哪部开始看比较好？</summary>
+            <div class="a">如果只想试试水，先看《河内十七岁》这类短片，18 分钟就能判断是否适应节奏；如果打算追长剧，建议从已完结的《西贡十二点》或《河粉店人家》入手，避免卡在连载中间。想感受地域质感，可以选《湄公河岸》。</div>
+          </details>
+          <details class="q">
+            <summary>翻拍剧和原版差别大吗，怎么判断值不值得看？</summary>
+            <div class="a">差别集中在职业设定、集数和结局三处。把原作白领改成渔民或摊贩、集数从 50 集压到 30 集左右、结局重拍的版本，通常改动较大；只换城市名的版本改动有限。条目里会标注原版来源与主要改动点，可以先看标注再决定。</div>
+          </details>
+          <details class="q">
+            <summary>越南年代剧的评判标准通常是什么？</summary>
+            <div class="a">主要看三点：取景是否实景、方言是否保留、道具与服装的年代准确度。水上市集、古镇街道这类实景拍摄的作品，生活质感明显更强；统一用标准河内腔、在摄影棚搭景的作品，地域辨识度会弱一些。</div>
+          </details>
+          <details class="q">
+            <summary>越南电影和越南剧集在题材上有什么不同？</summary>
+            <div class="a">院线电影以喜剧、爱情和恐怖为主，时长 90 至 120 分钟，节奏更集中；剧集则偏重家庭伦理、都市情感与年代记忆，靠长线人物关系推进。近年也有电影团队转向剧集制作，两边题材边界在变模糊。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 9 评论 -->
+      <section class="block" id="comments">
+        <div class="block-h">
+          <h2>观众评论</h2>
+          <span class="sub">14 条近期留言</span>
+        </div>
+        <div class="comments">
+          <div class="cm"><div class="cm-h"><span class="av" style="background:#0f7a63">林</span><span class="nick">林间小满</span><span class="on">12-03</span></div><p>《湄公河岸》第 12 集的分家戏拍得很克制，没有大喊大叫，全靠眼神和停顿，这种处理在家庭剧里不多见。</p></div>
+          <div class="cm"><div class="cm-h"><span class="av" style="background:#12302a">陈</span><span class="nick">陈默不默</span><span class="on">12-03</span></div><p>西贡十二点的夜班设定挺新鲜，就是中段几条线切得有点碎，看到第 15 集才顺过来。</p></div>
+          <div class="cm"><div class="cm-h"><span class="av" style="background:#d9a441;color:#2a1f06">阿</span><span class="nick">阿阮的相机</span><span class="on">12-02</span></div><p>会安灯笼的摄影真的值得单独拎出来说，雨季的灯笼巷那场戏，光线处理比剧情更抓人。</p></div>
+          <div class="cm"><div class="cm-h"><span class="av" style="background:#16423a">周</span><span class="nick">周末看片组</span><span class="on">12-02</span></div><p>市场三人组的方言笑点很密，但非南部观众可能要适应一下，前半段我有点跟不上节奏。</p></div>
+          <div class="cm"><div class="cm-h"><span class="av" style="background:#0f7a63">南</span><span class="nick">南方有雨</span><span class="on">12-01</span></div><p>大叻雾季的雾气镜头不是特效，实景拍的，山城那种湿冷感很到位。悬疑线稍弱，氛围是加分项。</p></div>
+          <div class="cm"><div class="cm-h"><span class="av" style="background:#12302a">苏</span><span class="nick">苏打水加冰</span><span class="on">12-01</span></div><p>河粉店人家追完了，36 集没有明显注水，店铺继承那条线收得比较稳。适合吃饭时看。</p></div>
+          <div class="cm"><div class="cm-h"><span class="av" style="background:#d9a441;color:#2a1f06">小</span><span class="nick">小院薄荷</span><span class="on">11-30</span></div><p>河内十七岁的 18 分钟拍得挺完整，结尾没有硬煽情，这点比很多同类校园短片好。</p></div>
+          <div class="cm"><div class="cm-h"><span class="av" style="background:#16423a">秋</span><span class="nick">秋刀鱼罐头</span><span class="on">11-30</span></div><p>迟来的春天越南版改动其实不算大，职业从公司职员改成渔业合作社，其他基本照搬，看过原版的可以不急。</p></div>
+          <div class="cm"><div class="cm-h"><span class="av" style="background:#0f7a63">海</span><span class="nick">海边旧书店</span><span class="on">11-29</span></div><p>顺化河上这部纪录片很安静，摆渡人的访谈没有配乐，反而更能听进去。26 分钟一口气看完。</p></div>
+          <div class="cm"><div class="cm-h"><span class="av" style="background:#12302a">路</span><span class="nick">路过岘港</span><span class="on">11-29</span></div><p>翻拍剧的标注挺有用，至少能提前知道哪些改了结局，省得看到一半发现和原版差太多。</p></div>
+          <div class="cm"><div class="cm-h"><span class="av" style="background:#d9a441;color:#2a1f06">青</span><span class="nick">青木瓜之味</span><span class="on">11-28</span></div><p>年代剧还是得看实景，摄影棚搭的水上市集一眼就能看出来，质感差挺多的。</p></div>
+          <div class="cm"><div class="cm-h"><span class="av" style="background:#16423a">老</span><span class="nick">老陈看剧</span><span class="on">11-28</span></div><p>西贡十二点我个人觉得中规中矩，群像线多但深度一般，7 分左右比较合适，8.3 略高了。</p></div>
+          <div class="cm"><div class="cm-h"><span class="av" style="background:#0f7a63">月</span><span class="nick">月光下的猫</span><span class="on">11-27</span></div><p>想找会安取景的作品，这里列得比较清楚，顺着分类翻到好几部没听过的。</p></div>
+          <div class="cm"><div class="cm-h"><span class="av" style="background:#12302a">竹</span><span class="nick">竹篮打水</span><span class="on">11-27</span></div><p>短片单元更新挺勤，每周都能刷到新的高校作品，完成度参差但整体比去年好。</p></div>
+        </div>
+      </section>
+
+      <!-- 10 相关资讯 -->
+      <section class="block" id="news">
+        <div class="block-h">
+          <h2>相关资讯</h2>
+          <span class="sub">6 条近期动态</span>
+        </div>
+        <div class="news">
+          <article>
+            <img src="https://picsum.photos/seed/vtv-schedule09/600/400" width="600" height="400" loading="lazy" alt="VTV 第一季度家庭伦理剧排播表画面">
+            <div class="n-body">
+              <h3><a href="#news">VTV 公布 2026 年第一季度家庭伦理档期，共 4 部新剧</a></h3>
+              <div class="n-meta"><time>2026-12-02</time><span>排播</span></div>
+              <p class="n-sum">四部新剧集中在周一周二晚间档，其中两部为年代背景，一部改编自越南小说。</p>
+            </div>
+          </article>
+          <article>
+            <img src="https://picsum.photos/seed/shortfilm-fest21/600/400" width="600" height="400" loading="lazy" alt="区域短片展映单元放映现场">
+            <div class="n-body">
+              <h3><a href="#news">区域短片展映单元公布入围名单，越南占 5 席</a></h3>
+              <div class="n-meta"><time>2026-11-30</time><span>短片</span></div>
+              <p class="n-sum">入围的 5 部作品中有 3 部来自河内高校团队，题材集中在城市青年与家庭迁移。</p>
+            </div>
+          </article>
+          <article>
+            <img src="https://picsum.photos/seed/remake-trend34/600/400" width="600" height="400" loading="lazy" alt="翻拍剧制作会议现场画面">
+            <div class="n-body">
+              <h3><a href="#news">翻拍剧立项数量同比上升，本地化改动成为讨论焦点</a></h3>
+              <div class="n-meta"><time>2026-11-28</time><span>趋势</span></div>
+              <p class="n-sum">行业讨论集中在职业设定重写与结局处理，部分制作方开始公布改动说明。</p>
+            </div>
+          </article>
+          <article>
+            <img src="https://picsum.photos/seed/mekong-drama08/600/400" width="600" height="400" loading="lazy" alt="湄公河岸拍摄地水上市集清晨">
+            <div class="n-body">
+              <h3><a href="#news">《湄公河岸》带动芹苴取景热，两部新年代剧已开机</a></h3>
+              <div class="n-meta"><time>2026-11-26</time><span>制作</span></div>
+              <p class="n-sum">新项目均选择水上市集与老宅实景拍摄，方言对白比例提高。</p>
+            </div>
+          </article>
+          <article>
+            <img src="https://picsum.photos/seed/streaming-vn17/600/400" width="600" height="400" loading="lazy" alt="流媒体平台越南影视专区界面">
+            <div class="n-body">
+              <h3><a href="#news">本地流媒体新增越南经典剧集专区，收录 1980 年代作品</a></h3>
+              <div class="n-meta"><time>2026-11-24</time><span>上线</span></div>
+              <p class="n-sum">首批上线 22 部老剧，部分做了画质修复，字幕提供越南语与英文字幕。</p>
+            </div>
+          </article>
+          <article>
+            <img src="https://picsum.photos/seed/comedy-box22/600/400" width="600" height="400" loading="lazy" alt="市场三人组票房庆功现场">
+            <div class="n-body">
+              <h3><a href="#news">《市场三人组》成为本年度越南喜剧票房前三</a></h3>
+              <div class="n-meta"><time>2026-11-22</time><span>票房</span></div>
+              <p class="n-sum">方言喜剧在南部市场表现突出，发行方已确认筹备续集。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 11 相关推荐 -->
+      <section class="block" id="relate">
+        <div class="block-h">
+          <h2>相关推荐方向</h2>
+          <span class="sub">延伸查找的 8 个入口</span>
+        </div>
+        <div class="tagindex">
+          <a href="#featured">水上市集取景作品 <small>12</small></a>
+          <a href="#featured">岘港背景家庭剧 <small>9</small></a>
+          <a href="#featured">河内高校短片 <small>18</small></a>
+          <a href="#featured">南部方言喜剧 <small>14</small></a>
+          <a href="#featured">越南小说改编剧 <small>11</small></a>
+          <a href="#featured">结局重拍的翻拍剧 <small>7</small></a>
+          <a href="#featured">会安古镇取景 <small>6</small></a>
+          <a href="#featured">1980 年代老剧修复 <small>22</small></a>
+        </div>
+      </section>
+
+      <!-- 12 时间线 -->
+      <section class="block" id="timeline">
+        <div class="block-h">
+          <h2>条目时间线</h2>
+          <span class="sub">近一年关键节点</span>
+        </div>
+        <ul class="timeline panel">
+          <li>
+            <div class="tl-h"><b>湄公河岸开机</b><time>2026-03</time></div>
+            <p>芹苴水上市集实景拍摄，南部方言对白为主，同期录音。</p>
+          </li>
+          <li>
+            <div class="tl-h"><b>河内十七岁入围短片展映</b><time>2026-06</time></div>
+            <p>河内高校团队作品，18 分钟，获区域短片展映提名。</p>
+          </li>
+          <li>
+            <div class="tl-h"><b>西贡十二点全季上线</b><time>2026-08</time></div>
+            <p>24 集一次性放出，群像叙事，覆盖第一郡夜班职业。</p>
+          </li>
+          <li>
+            <div class="tl-h"><b>市场三人组院线上映</b><time>2026-09</time></div>
+            <p>方言喜剧，南部市场表现突出，进入年度喜剧票房前三。</p>
+          </li>
+          <li>
+            <div class="tl-h"><b>湄公河岸开播</b><time>2026-11</time></div>
+            <p>周更 2 集，播出后带动同类年代剧立项。</p>
+          </li>
+          <li>
+            <div class="tl-h"><b>经典剧集专区上线</b><time>2026-11</time></div>
+            <p>首批 22 部 1980 年代作品，部分完成画质修复。</p>
+          </li>
+        </ul>
+      </section>
+
+    </main>
+
+    <!-- 右辅助栏 -->
+    <aside class="rail-r">
+      <div class="panel" style="margin-bottom:16px">
+        <div class="panel-h">热看条目 <span style="color:var(--jade);font-size:11px">TOP 6</span></div>
+        <div class="hotlist">
+          <a href="#featured"><span class="rank">1</span><span class="t">湄公河岸<small>年代剧 · 连载至 12 集</small></span></a>
+          <a href="#featured"><span class="rank">2</span><span class="t">西贡十二点<small>都市情感 · 已完结</small></span></a>
+          <a href="#featured"><span class="rank">3</span><span class="t">市场三人组<small>喜剧电影 · 98 分钟</small></span></a>
+          <a href="#featured"><span class="rank">4</span><span class="t">河粉店人家<small>家庭伦理 · 36 集</small></span></a>
+          <a href="#featured"><span class="rank">5</span><span class="t">会安灯笼<small>爱情电影 · 112 分钟</small></span></a>
+          <a href="#featured"><span class="rank">6</span><span class="t">大叻雾季<small>悬疑剧 · 连载至 9 集</small></span></a>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-h">更新速览</div>
+        <ul class="upd">
+          <li><time>12-03</time><span>湄公河岸 第 12 集</span></li>
+          <li><time>12-02</time><span>大叻雾季 第 9 集</span></li>
+          <li><time>12-02</time><span>短片单元 +14 条</span></li>
+          <li><time>12-01</time><span>西贡十二点 全季完成</span></li>
+          <li><time>11-30</time><span>翻拍剧 +3 条</span></li>
+          <li><time>11-28</time><span>河粉店人家 分集补全</span></li>
+        </ul>
+        <div class="rail-note">进度每周三同步，节假日排播顺延会在条目内单独标注。</div>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- 页尾 -->
+<footer class="site">
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <div class="brand">
+          <svg class="mark" viewBox="0 0 40 40" aria-hidden="true">
+            <rect x="1" y="1" width="38" height="38" rx="11" fill="#12302a"/>
+            <path d="M10 26.5 17.5 12l5 9 3.2-5.4L30 26.5z" fill="#d9a441"/>
+            <circle cx="13" cy="11" r="2.6" fill="#17a184"/>
+          </svg>
+          <span class="b-txt">
+            <span class="b-name">越南phim17x</span>
+            <span class="b-sub">Phim Việt · 影视索引</span>
+          </span>
+        </div>
+        <p>按剧集、电影、短片与翻拍剧四条线整理越南影视条目，标注类型、进度与看点，帮助观众判断先看什么、值不值得投入时间。</p>
+      </div>
+      <div class="f-cols">
+        <div class="f-col">
+          <h4>内容频道</h4>
+          <a href="#cats">越南剧集</a>
+          <a href="#cats">越南电影</a>
+          <a href="#cats">越南短片</a>
+          <a href="#cats">翻拍剧</a>
+          <a href="#cats">年代剧</a>
+        </div>
+        <div class="f-col">
+          <h4>查找与指南</h4>
+          <a href="#featured">精选条目</a>
+          <a href="#updates">最新更新</a>
+          <a href="#guide">观看路径</a>
+          <a href="#faq">常见问答</a>
+          <a href="#rank">热度榜</a>
+        </div>
+        <div class="f-col">
+          <h4>社区与动态</h4>
+          <a href="#comments">观众评论</a>
+          <a href="#news">相关资讯</a>
+          <a href="#timeline">条目时间线</a>
+          <a href="#relate">相关推荐方向</a>
+          <a href="#deep">深度解析</a>
+        </div>
+      </div>
+    </div>
+    <div class="f-bot">
+      <p>条目信息含类型标签、集数、更新进度与热度示例数据，用于辅助判断；排播与上线时间以各平台官方公告为准。本站不提供在线播放与下载服务。</p>
+      <p>© 2026 越南phim17x · 影视条目索引</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  // 平滑锚点：补偿吸顶公告条与页头高度
+  var offset = 64 + 40 + 16;
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href').slice(1);
+      if(!id) return;
+      var el = document.getElementById(id);
+      if(!el) return;
+      e.preventDefault();
+      var top = el.getBoundingClientRect().top + window.pageYOffset - offset;
+      window.scrollTo({top: top, behavior: 'smooth'});
+      if(history.replaceState) history.replaceState(null, '', '#' + id);
+    });
+  });
+  // 仅保留一个 FAQ 展开
+  var qs = document.querySelectorAll('details.q');
+  qs.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){ qs.forEach(function(o){ if(o!==d) o.open = false; }); }
+    });
+  });
+})();
+</script>
+</body>
+                            </html>
